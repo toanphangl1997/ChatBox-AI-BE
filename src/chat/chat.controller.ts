@@ -16,7 +16,7 @@ import { ChatService } from './chat.service';
 export class ChatController {
   constructor(private chatService: ChatService) {}
 
-  // // Route có thể chạy cả guest lẫn user
+  // Route có thể chạy cả guest lẫn user
   @UseGuards(OptionalJwtAuthGuard) // dùng guard optional
   @Post('message')
   async sendMessage(@Body('content') content: string, @Request() req: any) {
