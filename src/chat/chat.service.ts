@@ -55,7 +55,7 @@ export class ChatService {
         isAI: false,
       },
       include: {
-        sender: true, // lấy info user luôn
+        sender: true, // lấy info user
       },
     });
 
